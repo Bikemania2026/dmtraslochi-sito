@@ -2372,6 +2372,290 @@ textarea:focus-visible,
   section { padding: 80px 0; }
   .section-header { margin-bottom: 48px; }
 }
+
+/* ============================================
+   MIGLIORAMENTI VISIVI & RESPONSIVE AVANZATO
+   ============================================ */
+
+/* ---------- Variabili aggiuntive ---------- */
+:root {
+  --radius-card: 12px;
+  --radius-btn: 6px;
+}
+
+/* ---------- Tipografia migliorata ---------- */
+body {
+  font-size: 16px;
+  letter-spacing: -0.01em;
+}
+
+.section-subtitle {
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+/* ---------- Pulsanti più morbidi ---------- */
+.btn {
+  border-radius: var(--radius-btn);
+  padding: 15px 30px;
+}
+
+.btn-primary,
+.btn-dark,
+.btn-outline-dark,
+.btn-secondary {
+  border-radius: var(--radius-btn);
+}
+
+.header-phone {
+  border-radius: var(--radius-btn);
+}
+
+.topbar-cta,
+.topbar-instagram {
+  border-radius: 4px;
+}
+
+/* ---------- Topbar ---------- */
+@media (max-width: 480px) {
+  .topbar { padding: 8px 0; }
+  .topbar-right { gap: 10px; }
+  .topbar-cta { font-size: 11px; padding: 5px 12px; }
+  .topbar-instagram { font-size: 11px; padding: 5px 10px; }
+}
+
+/* ---------- Logo mark ---------- */
+.logo-mark {
+  border-radius: 8px;
+}
+
+/* ---------- Service cards ---------- */
+.services-grid {
+  gap: 2px;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+}
+
+.service-card {
+  padding: 44px 36px;
+  border-radius: 0;
+}
+
+@media (max-width: 1024px) {
+  .service-card { padding: 36px 28px; }
+}
+
+/* ---------- Why cards ---------- */
+.why-card {
+  border-radius: var(--radius-card);
+  padding: 36px 30px;
+}
+
+/* ---------- Trust bar ---------- */
+.trust-icon {
+  border-radius: 8px;
+  width: 48px;
+  height: 48px;
+}
+
+@media (max-width: 480px) {
+  .trust-grid { grid-template-columns: 1fr 1fr; gap: 14px; }
+  .trust-item { gap: 10px; }
+  .trust-text { font-size: 12px; }
+  .trust-text strong { font-size: 13px; }
+  .trust-bar { padding: 28px 0; }
+}
+
+/* ---------- Timeline / Process ---------- */
+.timeline-circle {
+  border-radius: 50%;
+}
+
+@media (max-width: 480px) {
+  .timeline { gap: 28px; }
+}
+
+/* ---------- Review cards ---------- */
+.review-card {
+  border-radius: var(--radius-card);
+  padding: 32px 28px;
+}
+
+.review-avatar {
+  border-radius: 50%;
+  width: 42px;
+  height: 42px;
+  font-size: 16px;
+}
+
+@media (max-width: 900px) {
+  .reviews-grid { grid-template-columns: 1fr; gap: 20px; }
+}
+
+@media (max-width: 600px) {
+  .reviews-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Google rating box ---------- */
+.google-rating {
+  border-radius: var(--radius-card);
+}
+
+/* ---------- Quote / Form ---------- */
+.quote-form {
+  border-radius: var(--radius-card);
+  padding: 44px;
+}
+
+.quote-direct {
+  border-radius: 8px;
+}
+
+.quote-whatsapp {
+  border-radius: 8px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  border-radius: 6px;
+  padding: 13px 15px;
+  font-size: 15px;
+  border: 1.5px solid transparent;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--color-primary);
+}
+
+.form-submit {
+  border-radius: var(--radius-btn);
+  padding: 17px;
+  font-size: 14px;
+}
+
+@media (max-width: 600px) {
+  .quote-form { padding: 28px 20px; }
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+}
+
+/* ---------- Gallery ---------- */
+.gallery-item {
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 160px;
+    gap: 10px;
+  }
+  .gallery-item:nth-child(n) { grid-column: span 1; grid-row: span 1; }
+  .gallery-item:nth-child(1) { grid-column: span 2; grid-row: span 1; }
+}
+
+/* ---------- Footer ---------- */
+.footer-social {
+  border-radius: 8px;
+  width: 38px;
+  height: 38px;
+}
+
+/* ---------- Floating call button ---------- */
+.floating-call {
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  bottom: 20px;
+  right: 20px;
+}
+
+/* ---------- Owner section ---------- */
+.owner-photo {
+  border-radius: 10px;
+}
+
+.owner-badge {
+  border-radius: 6px;
+}
+
+/* ---------- Hero mobile ---------- */
+@media (max-width: 480px) {
+  .hero { min-height: 100svh; padding: 60px 0 48px; }
+  .hero-title { font-size: clamp(2rem, 8vw, 3rem); margin-bottom: 18px; }
+  .hero-subtitle { font-size: 1rem; margin-bottom: 28px; }
+  .hero-cta { gap: 12px; margin-bottom: 32px; }
+  .hero-cta .btn { padding: 14px 22px; font-size: 13px; }
+  .hero-stats { gap: 16px; padding-top: 28px; }
+  .hero-google-badge { margin-bottom: 28px; padding: 12px 16px; }
+}
+
+/* ---------- Sezioni mobile ---------- */
+@media (max-width: 480px) {
+  section { padding: 64px 0; }
+  .section-header { margin-bottom: 36px; }
+  .container { padding: 0 18px; }
+  .section-title { font-size: clamp(1.9rem, 7vw, 2.6rem); }
+}
+
+/* ---------- Header mobile ---------- */
+@media (max-width: 480px) {
+  .header { padding: 14px 0; }
+  .logo-mark { width: 44px; height: 44px; font-size: 19px; }
+  .logo-name { font-size: 19px; }
+  .logo-tagline { font-size: 9px; }
+}
+
+/* ---------- Process section mobile ---------- */
+@media (max-width: 480px) {
+  .timeline-circle { width: 64px; height: 64px; font-size: 1.5rem; }
+  .timeline-step h4 { font-size: 1.1rem; }
+  .timeline-step p { font-size: 0.88rem; }
+}
+
+/* ---------- Owner mobile ---------- */
+@media (max-width: 480px) {
+  .owner-inner { gap: 36px; }
+  .owner-quote { font-size: clamp(1.2rem, 4.5vw, 1.5rem); }
+  .owner-text { font-size: 0.97rem; }
+}
+
+/* ---------- Why section mobile ---------- */
+@media (max-width: 480px) {
+  .why-grid { grid-template-columns: 1fr; gap: 16px; }
+  .why-card { padding: 28px 22px; }
+  .why-card-number { font-size: 2.4rem; }
+  .why-card h3 { font-size: 1.25rem; }
+}
+
+/* ---------- Quote section mobile ---------- */
+@media (max-width: 480px) {
+  .quote-inner { gap: 36px; }
+  .quote-direct-number { font-size: 1.6rem; }
+  .quote-whatsapp { padding: 14px 18px; }
+  .quote-whatsapp-action { font-size: 1.15rem; }
+}
+
+/* ---------- Footer mobile ---------- */
+@media (max-width: 480px) {
+  .footer { padding: 56px 0 0; }
+  .footer-grid { gap: 32px; }
+  .footer-brand p { font-size: 13px; }
+  .footer-col h4 { margin-bottom: 16px; }
+  .footer-bottom { font-size: 12px; gap: 10px; }
+  .footer-bottom-links { gap: 16px; }
+}
+
+/* ---------- Scroll più fluido (already set, enforce here) ---------- */
+html { scroll-padding-top: 80px; }
+
+/* ---------- Selezione testo con colori brand ---------- */
+::selection {
+  background: rgba(165, 42, 42, 0.18);
+  color: var(--color-black);
+}
 </style>
 </head>
 <body>
